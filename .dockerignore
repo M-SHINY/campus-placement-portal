@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+*.pyo
+*.db
+.DS_Store
+.git
+.gitignore
+nginx/
+frontend/
+load_testing/
+*.md
+*.sh
+.dockerignore

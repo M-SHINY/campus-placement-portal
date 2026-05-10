@@ -4,9 +4,11 @@
 **DSCC Project — Distributed Systems & Cloud Computing**
 
 **Team Members:**
-- Deeksha – 1602-23-737-139
-- Gitika – 1602-23-737-141
-- Shiny – 1602-23-737-169
+- Shiny –
+- Gitika – 
+- Deeksha – 
+
+
 
 ---
 
